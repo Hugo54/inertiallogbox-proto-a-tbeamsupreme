@@ -1,4 +1,4 @@
-# InertialLogBox — T-Beam S3 Supreme
+# InertialLogBox — T-Beam S3 Supreme - Prototype A
 
 Standalone GPS (MAX-M10S) + IMU (QMI8658) logger writing to a microSD card, in a single CSV at 10 Hz. General-purpose inertial box: usable in any project that needs motion data (vehicle, sport, robotics, experiments, boat...).
 **BOOT** (GPIO0): short press = Start/Stop a session; **long press (3 s) while idle = roll/pitch zero calibration** (box flat, stored persistently). OLED (single page): status, battery, GPS, latitude/longitude, roll/pitch/heading, sensor status.
